@@ -9,14 +9,17 @@ secties:
       Hoofdvestiging: Huttelaan 30, 3001 Heverlee\
       Oprichtingsdatum: 20/03/2017
   - titel: Bestuur
-    tekst: |-
-      Voorzitter: Lander De Meester
+    tekst: >-
+      Voorzitter: Lander De Meester -
+      [voorzitter@chirospiritheverlee.be](mailto:voorzitter@chirospiritheverlee.be)
 
-      Penningmeester: Siebert Colpaert
 
-      Secretaris: Wout Goossens
+      Penningmeester: Siebert Colpaert - [penningmeester@chirospiritheverlee.be](mailto:penningmeester@chirospiritheverlee.be)
+
+
+      Secretaris: Wout Goossens - [secretaris@chirospiritheverlee.be](mailto:secretaris@chirospiritheverlee.be)
 fotos: []
 documenten: []
 contact: Vragen over de vzw? Mail naar
-  [vzw@chirospiritheverlee.com](mailto:chirospiritheverlee@gmail.com).
+  [vzw@chirospiritheverlee.be](mailto:chirospiritheverlee@gmail.com)
 ---
