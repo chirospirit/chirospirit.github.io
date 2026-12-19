@@ -12,7 +12,7 @@
     {% for item in collections.kalenderOpDatum %}
       <li>
         <strong>{{ item.data.datum | readableDate }}</strong> —
-        {{ item.data.titel }}
+        {% if item.data.detail_tekst %}<a class="groep-link" onclick="toonPagina('activiteit-{{ item.fileSlug }}')">{{ item.data.titel }}</a>{% else %}{{ item.data.titel }}{% endif %}
         {% if item.data.beschrijving %}<br><span>{{ item.data.beschrijving }}</span>{% endif %}
       </li>
     {% endfor %}

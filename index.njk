@@ -197,8 +197,7 @@ function toonPagina(id) {
 
 (function() {
   var hash = location.hash.slice(1);
-  var geldig = ['over-ons','kalender','groepen','leiding','inschrijven','verhuur','vzw','documenten','contact'{% for g in collections.groepenOpVolgorde %},'groep-{{ g.fileSlug }}'{% endfor %}];
-  if (hash && geldig.indexOf(hash) !== -1) {
+  var geldig = ['over-ons','kalender','groepen','leiding','inschrijven','verhuur','vzw','documenten','contact'{% for g in collections.groepenOpVolgorde %},'groep-{{ g.fileSlug }}'{% endfor %}{% for k in collections.kalenderOpDatum %}{% if k.data.detail_tekst %},'activiteit-{{ k.fileSlug }}'{% endif %}{% endfor %}];  if (hash && geldig.indexOf(hash) !== -1) {
     toonPagina(hash);
   }
 })();

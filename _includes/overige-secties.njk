@@ -177,3 +177,19 @@
   {% endif %}
 </section>
 {% endfor %}
+
+{% for item in collections.kalenderOpDatum %}
+{% if item.data.detail_tekst %}
+<section id="activiteit-{{ item.fileSlug }}" class="pagina">
+  <p><a class="groep-link" onclick="toonPagina('kalender')">← Terug naar de kalender</a></p>
+  <h2>{{ item.data.titel }}</h2>
+  <ul class="lijst">
+    <li><strong>Wanneer:</strong> {{ item.data.datum | readableDate }}{% if item.data.uur %} om {{ item.data.uur }}{% endif %}</li>
+    {% if item.data.locatie %}<li><strong>Waar:</strong> {{ item.data.locatie }}</li>{% endif %}
+  </ul>
+  {% if item.data.foto %}<img class="foto groep-foto" src="{{ item.data.foto }}" alt="{{ item.data.titel }}">{% endif %}
+  {{ item.data.detail_tekst | markdown | safe }}
+  {% if item.data.link %}<p><a href="{{ item.data.link }}" target="_blank" rel="noopener">{{ item.data.link_tekst or "Meer info" }}</a></p>{% endif %}
+</section>
+{% endif %}
+{% endfor %}

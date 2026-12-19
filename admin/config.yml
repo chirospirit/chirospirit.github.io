@@ -78,6 +78,12 @@ collections:
         picker_utc: true
       - {label: "Titel", name: "titel", widget: "string"}
       - {label: "Beschrijving", name: "beschrijving", widget: "text", required: false}
+      - { label: "Uur", name: "uur", widget: "string", required: false, hint: "Bijvoorbeeld 20:00" }
+      - { label: "Locatie", name: "locatie", widget: "string", required: false }
+      - { label: "Foto of affiche", name: "foto", widget: "image", required: false }
+      - { label: "Uitgebreide info (maakt het item klikbaar)", name: "detail_tekst", widget: "markdown", required: false }
+      - { label: "Knop: link (bv. inschrijfformulier)", name: "link", widget: "string", required: false }
+      - { label: "Knop: tekst", name: "link_tekst", widget: "string", required: false }
 
   # -------------------------------------------------------------
   # GROEPEN — create: True zodat er groepen bijgemaakt kunnen worden
